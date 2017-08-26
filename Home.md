@@ -53,7 +53,7 @@ You can now enable/disable/flush the cache and test to make sure that everything
 ```
 var_dump( time() );
 
-$time = $cache->get_object( '_cache_key_name', function() {
+$time = $cache->get_object( 'php_time', function() {
   return time();
 });
 
