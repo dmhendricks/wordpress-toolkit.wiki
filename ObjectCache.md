@@ -9,8 +9,8 @@ The ObjectCache class is intended to make it easy to reduce database calls and o
 use WordPress_ToolKit\ObjectCache;
 
 $cache = new ObjectCache( 'object_cache' => [
-	'group' => 'my_plugin_cache',
-    'expire_hours' => 72 ]
+  'group' => 'my_plugin_cache',
+  'expire_hours' => 72 ]
 );
 ```
 
