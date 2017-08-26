@@ -1,5 +1,3 @@
-# ObjectCache
-
 The ObjectCache class is intended to make it easy to reduce database calls and other resource-intensive operations.
 
 * If object caching is enabled and the key exists, it will be return from cache.
