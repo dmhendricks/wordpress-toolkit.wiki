@@ -29,7 +29,7 @@ $my_option = $cache->get_object( 'cache_key_name', function() {
 #### Carbon Fields Example
 
 ```
-$my_option = $cache->get_object( '_cache_key_name', function() {
+$my_option = $cache->get_object( 'carbon_field_name', function() {
   return carbon_get_theme_option( 'carbon_field_name' );
 });
 ```
