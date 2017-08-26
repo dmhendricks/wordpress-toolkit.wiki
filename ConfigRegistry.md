@@ -16,12 +16,12 @@ $cache = new ConfigRegistry( '/path/to/config.json' );
 use WordPress_ToolKit\ConfigRegistry;
 
 $config = new ConfigRegistry(
-	'name' => 'My Plugin',
-    'slug' => 'my-plugin',
-    'data' => array(
-    	'version' => '1.0.0',
-    	'textdomain' => 'my-text-domain'
-    )
+  'name' => 'My Plugin',
+  'slug' => 'my-plugin',
+  'data' => array(
+    'version' => '1.0.0',
+    'textdomain' => 'my-text-domain'
+  )
 );
 ```
 
