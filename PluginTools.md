@@ -1,7 +1,7 @@
 A class for retrieving data and performing various tasks on plugins.
 
-* [Get Current Plugin Data](#)
-* [Hide Plugin(s) from WP Admin](#)
+* [Get Current Plugin Data](https://github.com/dmhendricks/wordpress-toolkit/wiki/PluginTools#get-current-plugin-data)
+* [Hide Plugin(s) from WP Admin](https://github.com/dmhendricks/wordpress-toolkit/wiki/PluginTools#hide-plugins-from-wp-admin)
 
 ## Instantiation
 
@@ -75,7 +75,7 @@ echo $plugin_data->get( 'meta/Name' );
 
 ### Hide Plugin(s) from WP Admin
 
-This method allows you to hide one or more plugins from WP Admin > Settings.
+This method allows you to hide one or more plugins from WP Admin > Settings (excluding multisite network admin).
 
 To hide a single plugin:
 
@@ -83,7 +83,7 @@ To hide a single plugin:
 $plugin_obj->hide_plugins( 'akismet/akismet.php' );
 ```
 
-To hide the current plugin (using the data from [get_current_plugin_data()](#):
+To hide the current plugin (using the data from [get_current_plugin_data()](https://github.com/dmhendricks/wordpress-toolkit/wiki/PluginTools#get-current-plugin-data):
 
 ```
 $plugin_data = $plugin_obj->get_current_plugin_data();
