@@ -8,6 +8,8 @@ A class for retrieving data and performing various tasks on plugins.
 Currently, the class doesn't accept any arguments. This will change as new features are added. This is an initial version and it will be improved.
 
 ```
+use WordPress_ToolKit\PluginTools;
+
 $plugin_obj = new PluginTools();
 ```
 
