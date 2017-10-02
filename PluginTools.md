@@ -10,7 +10,7 @@ Currently, the class doesn't accept any arguments. This will change as new featu
 ```
 use WordPress_ToolKit\PluginTools;
 
-$plugin_obj = new PluginTools();
+$plugin_obj = new PluginTools( __DIR__ );
 ```
 
 ## Usage Examples
